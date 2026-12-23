@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "trained_on": "2026-12-23",
+  "rows": {
+    "train": 36168,
+    "test": 9043
+  },
+  "leaky_baseline_uses_duration": {
+    "roc_auc": 0.856,
+    "pr_auc": 0.5071,
+    "brier": 0.0736,
+    "base_rate": 0.117
+  },
+  "propensity_model": {
+    "roc_auc": 0.8029,
+    "pr_auc": 0.46,
+    "brier": 0.0802,
+    "base_rate": 0.117
+  },
+  "lift_top_10pct": 4.42,
+  "decision": {
+    "value_per_sale": 50.0,
+    "cost_per_call": 5.0,
+    "threshold": 0.09,
+    "calls": 2435,
+    "sales": 734,
+    "profit": 24525.0,
+    "profit_if_call_everyone": 7685.0
+  },
+  "top_features": {
+    "poutcome": 0.133,
+    "month": 0.1255,
+    "contact": 0.073,
+    "day": 0.0495,
+    "housing": 0.0171,
+    "pdays": 0.0118
+  },
+  "drift_check_future_20pct": {
+    "train_base_rate": 0.0673,
+    "roc_auc": 0.5981,
+    "pr_auc": 0.3827,
+    "brier": 0.2722,
+    "base_rate": 0.3158
+  }
+}
